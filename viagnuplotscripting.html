@@ -181,66 +181,66 @@
             <div class="main-content">
                 
 <p class="rvps2"><span class="rvts6">In the current version, the changes on a ternary graphs can only be done via gnuplot script commands. These commands are illustrated in the tutorial </span><span class="rvts6">Blending of OPC with GFBS and SF in variable amounts (ternary)</span><span class="rvts6"> (see </span><a class="rvts16" href="Tutorial-BlendingofOPCwithGBFSan.html">TB_Ternary</a><span class="rvts6">).</span></p>
-<h1 class="rvps7"><a name="ScaleofAxes"></a><span class="rvts0"><span class="rvts86">Scale of the axes</span></span></h1>
+<h1 class="rvps7"><a name="ScaleofAxes"></a><span class="rvts0"><span class="rvts85">Scale of the axes</span></span></h1>
 <p class="rvps13"><span class="rvts6"><br/></span></p>
-<p class="rvps2"><span class="rvts6">Zooming in a specific region of the ternary graph are set with </span><span class="rvts54">TERNARY_X_MIN</span><span class="rvts6">, </span><span class="rvts54">TERNARY_X_MAX</span><span class="rvts6">, </span><span class="rvts54">TERNARY_Y_MIN</span><span class="rvts6">, </span><span class="rvts54">TERNARY_Y_MAX</span><span class="rvts6">, </span><span class="rvts54">TERNARY_Z_MIN</span><span class="rvts6">, and </span><span class="rvts54">TERNARY_Z_MAX</span><span class="rvts6">.</span></p>
+<p class="rvps2"><span class="rvts6">Zooming in a specific region of the ternary graph are set with </span><span class="rvts53">TERNARY_X_MIN</span><span class="rvts6">, </span><span class="rvts53">TERNARY_X_MAX</span><span class="rvts6">, </span><span class="rvts53">TERNARY_Y_MIN</span><span class="rvts6">, </span><span class="rvts53">TERNARY_Y_MAX</span><span class="rvts6">, </span><span class="rvts53">TERNARY_Z_MIN</span><span class="rvts6">, and </span><span class="rvts53">TERNARY_Z_MAX</span><span class="rvts6">.</span></p>
 <p class="rvps2"><span class="rvts6">To be valid, an equilateral triangle subregion needs to be defined constraint by a total sum of 100. Three variables are independent, three are dependent.</span></p>
 <p class="rvps2"><span class="rvts6">If the minimum values for each axis are defined, the zoom region is set via</span></p>
 <p class="rvps2"><span class="rvts6"><br/></span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_X_MIN = 70</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Y_MIN = 0</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Z_MIN = 0</span></p>
-<p class="rvps17"><span class="rvts54">L = 100 - TERNARY_X_MIN - TERNARY_Y_MIN - TERNARY_Z_MIN&nbsp;</span></p>
-<p class="rvps17"><span class="rvts54"><br/></span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_X_MAX = TERNARY_X_MIN + L</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Y_MAX = TERNARY_Y_MIN + L</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Z_MAX = TERNARY_Z_MIN + L</span></p>
-<p class="rvps2"><span class="rvts74"><br/></span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_X_MIN = 70</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Y_MIN = 0</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Z_MIN = 0</span></p>
+<p class="rvps17"><span class="rvts53">L = 100 - TERNARY_X_MIN - TERNARY_Y_MIN - TERNARY_Z_MIN&nbsp;</span></p>
+<p class="rvps17"><span class="rvts53"><br/></span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_X_MAX = TERNARY_X_MIN + L</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Y_MAX = TERNARY_Y_MIN + L</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Z_MAX = TERNARY_Z_MIN + L</span></p>
+<p class="rvps2"><span class="rvts73"><br/></span></p>
 <p class="rvps2"><span class="rvts6">If the range of one of the axis is set together with the minimum of of another axis, the zoom region is set via (X full range and Y minimum value)</span></p>
 <p class="rvps2"><span class="rvts6"><br/></span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_X_MIN = 60</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_X_MAX = 85</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Y_MIN = 15</span></p>
-<p class="rvps17"><span class="rvts54">L = TERNARY_X_MAX - TERNARY_X_MIN&nbsp;</span></p>
-<p class="rvps17"><span class="rvts54"><br/></span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Y_MAX = TERNARY_Y_MIN + L</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Z_MIN = 100 - TERNARY_X_MIN - TERNARY_Y_MIN &nbsp;-L</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Z_MAX = TERNARY_Z_MIN + L</span></p>
-<p class="rvps2"><span class="rvts74"><br/></span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_X_MIN = 60</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_X_MAX = 85</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Y_MIN = 15</span></p>
+<p class="rvps17"><span class="rvts53">L = TERNARY_X_MAX - TERNARY_X_MIN&nbsp;</span></p>
+<p class="rvps17"><span class="rvts53"><br/></span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Y_MAX = TERNARY_Y_MIN + L</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Z_MIN = 100 - TERNARY_X_MIN - TERNARY_Y_MIN &nbsp;-L</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Z_MAX = TERNARY_Z_MIN + L</span></p>
+<p class="rvps2"><span class="rvts73"><br/></span></p>
 <p class="rvps2"><span class="rvts6">If unacceptable values are selected, the ternary graph will have an invalid zoom region and other values need to be defined. A quick check is&nbsp;</span></p>
-<p class="rvps34"><span class="rvts85"><br/></span></p>
-<p class="rvps35"><span class="rvts54">Xmin + Ymin + L ≤ 100</span></p>
+<p class="rvps34"><span class="rvts84"><br/></span></p>
+<p class="rvps35"><span class="rvts53">Xmin + Ymin + L ≤ 100</span></p>
 <p class="rvps2"><span class="rvts6"><br/></span></p>
-<p class="rvps2"><span class="rvts6">When a zoom region is defined, tic length may become too long - the default value is 2. When defining the zoom region, a good rule of thumb for setting the tic length is </span><span class="rvts54">2.0*L/100</span><span class="rvts6"> (given </span><span class="rvts54">L</span><span class="rvts6"> is defined as above) using </span><span class="rvts54">TERNARY_TIC_LENGTH</span><span class="rvts6">:</span></p>
+<p class="rvps2"><span class="rvts6">When a zoom region is defined, tic length may become too long - the default value is 2. When defining the zoom region, a good rule of thumb for setting the tic length is </span><span class="rvts53">2.0*L/100</span><span class="rvts6"> (given </span><span class="rvts53">L</span><span class="rvts6"> is defined as above) using </span><span class="rvts53">TERNARY_TIC_LENGTH</span><span class="rvts6">:</span></p>
 <p class="rvps2"><span class="rvts6"><br/></span></p>
-<p class="rvps2"><span class="rvts6"> &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="rvts54">TERNARY_TIC_LENGTH = 2.0*L/100</span></p>
-<p class="rvps2"><span class="rvts74"><br/></span></p>
+<p class="rvps2"><span class="rvts6"> &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="rvts53">TERNARY_TIC_LENGTH = 2.0*L/100</span></p>
+<p class="rvps2"><span class="rvts73"><br/></span></p>
 <p class="rvps13"><span class="rvts6"><br/></span></p>
-<h1 class="rvps7"><a name="Labels"></a><span class="rvts0"><span class="rvts86">Labels and Grid</span></span></h1>
-<p class="rvps2"><span class="rvts6">The label and grid spacing are set with </span><span class="rvts54">TERNARY_X_STEP</span><span class="rvts6">, </span><span class="rvts54">TERNARY_Y_STEP</span><span class="rvts6">, and </span><span class="rvts54">TERNARY_Z_STEP</span><span class="rvts6">, for example</span></p>
-<p class="rvps17"><span class="rvts54"><br/></span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_X_STEP = 5</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Y_STEP = 5</span></p>
-<p class="rvps17"><span class="rvts54">TERNARY_Z_STEP = 5</span></p>
-<p class="rvps17"><span class="rvts54"><br/></span></p>
-<p class="rvps2"><span class="rvts6">Removing grid lines is done with </span><span class="rvts54">TERNARY_NO_GRID</span><span class="rvts6">. When it is set to 1, grid lines will not appear (default value is 0 with grid lines displayed). When defining a zoom region, some tics may disappear - this issue is not solved yet. Removing the grid lines (</span><span class="rvts54">TERNARY_NO_GRID = 1</span><span class="rvts6">) will solve this.</span></p>
+<h1 class="rvps7"><a name="Labels"></a><span class="rvts0"><span class="rvts85">Labels and Grid</span></span></h1>
+<p class="rvps2"><span class="rvts6">The label and grid spacing are set with </span><span class="rvts53">TERNARY_X_STEP</span><span class="rvts6">, </span><span class="rvts53">TERNARY_Y_STEP</span><span class="rvts6">, and </span><span class="rvts53">TERNARY_Z_STEP</span><span class="rvts6">, for example</span></p>
+<p class="rvps17"><span class="rvts53"><br/></span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_X_STEP = 5</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Y_STEP = 5</span></p>
+<p class="rvps17"><span class="rvts53">TERNARY_Z_STEP = 5</span></p>
+<p class="rvps17"><span class="rvts53"><br/></span></p>
+<p class="rvps2"><span class="rvts6">Removing grid lines is done with </span><span class="rvts53">TERNARY_NO_GRID</span><span class="rvts6">. When it is set to 1, grid lines will not appear (default value is 0 with grid lines displayed). When defining a zoom region, some tics may disappear - this issue is not solved yet. Removing the grid lines (</span><span class="rvts53">TERNARY_NO_GRID = 1</span><span class="rvts6">) will solve this.</span></p>
 <p class="rvps13"><span class="rvts6"><br/></span></p>
-<h1 class="rvps7"><span class="rvts0"><span class="rvts86">Colour scale</span></span></h1>
+<h1 class="rvps7"><span class="rvts0"><span class="rvts85">Colour scale</span></span></h1>
 <p class="rvps21"><span class="rvts6">The colour is defined with the </span><a class="rvts16" href="http://www.gnuplot.info/docs_6.0/loc14765.html">set palette</a><span class="rvts6"> commands from gnuplot. The default values are:</span></p>
 <p class="rvps17"><span class="rvts6"><br/></span></p>
-<p class="rvps17"><span class="rvts54">set palette maxcolors 10</span></p>
-<p class="rvps17"><span class="rvts54">set palette model RGB</span></p>
-<p class="rvps17"><span class="rvts54">set palette defined (0 "web-blue" , 0.25 "light-blue", 0.5 "web-green", 0.75 "yellow" , 1.0 "red")</span></p>
+<p class="rvps17"><span class="rvts53">set palette maxcolors 10</span></p>
+<p class="rvps17"><span class="rvts53">set palette model RGB</span></p>
+<p class="rvps17"><span class="rvts53">set palette defined (0 "web-blue" , 0.25 "light-blue", 0.5 "web-green", 0.75 "yellow" , 1.0 "red")</span></p>
 <p class="rvps17"><span class="rvts6"><br/></span></p>
 <p class="rvps2"><span class="rvts6">The colorbox is defined with the </span><a class="rvts16" href="http://www.gnuplot.info/docs_6.0/loc11402.html">set colorbox</a><span class="rvts6"> command, colorbox tics and labels with </span><a class="rvts16" href="http://www.gnuplot.info/docs_6.0/loc18413.html">set cbtics</a><span class="rvts6">. The default values are:</span></p>
 <p class="rvps2"><span class="rvts6"><br/></span></p>
-<p class="rvps17"><span class="rvts54">set colorbox vertical user origin 0.85,.175 size .03,.725&nbsp;</span></p>
-<p class="rvps17"><span class="rvts54">set cbtics scale 0</span></p>
+<p class="rvps17"><span class="rvts53">set colorbox vertical user origin 0.85,.175 size .03,.725&nbsp;</span></p>
+<p class="rvps17"><span class="rvts53">set cbtics scale 0</span></p>
 <p class="rvps13"><span class="rvts6"><br/></span></p>
-<h1 class="rvps7"><span class="rvts0"><span class="rvts86">Contours</span></span></h1>
+<h1 class="rvps7"><span class="rvts0"><span class="rvts85">Contours</span></span></h1>
 <p class="rvps13"><span class="rvts6">TBC</span></p>
 <p class="rvps13"><span class="rvts6"><br/></span></p>
-<p class="rvps13"><span class="rvts74"></span><span class="rvts6"></span></p>
+<p class="rvps13"><span class="rvts73"></span><span class="rvts6"></span></p>
 
             </div>
             
